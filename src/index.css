@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  input[type='range'] {
+    @apply appearance-none bg-transparent cursor-pointer;
+  }
+
+  input[type='range']::-webkit-slider-thumb {
+    @apply appearance-none w-6 h-6 rounded-full bg-gradient-to-r from-blue-500 to-green-500 cursor-pointer shadow-lg hover:scale-110 transition-transform;
+  }
+
+  input[type='range']::-moz-range-thumb {
+    @apply w-6 h-6 rounded-full bg-gradient-to-r from-blue-500 to-green-500 cursor-pointer shadow-lg hover:scale-110 transition-transform border-0;
+  }
+
+  input[type='range']::-webkit-slider-runnable-track {
+    @apply h-3 rounded-lg;
+  }
+
+  input[type='range']::-moz-range-track {
+    @apply h-3 rounded-lg;
+  }
+}
