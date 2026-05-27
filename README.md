@@ -190,3 +190,4 @@ Large-scale deployment architecture
 Conclusion
 
 This project demonstrates how AI, IoT, and Cloud technologies can be integrated to build a smart and scalable green hydrogen production ecosystem. It aligns with Clean & Green Technology initiatives and supports the transition toward sustainable energy independence.
+"# Green_Hydrogen_Dashboard" 
